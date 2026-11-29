@@ -1,10 +1,11 @@
 # Beer Tracking Report
-*Generated on 2026-11-28 22:37:57*
+*Generated on 2026-11-29 22:56:32*
 
 ## 📸 Beer Snapshots
 
 | Timestamp | Beer Count |
 |-----------|------------|
+| 2026-11-29 22:56:32.069146 | 53 |
 | 2026-11-28 22:37:57.787274 | 45 |
 | 2026-11-28 00:16:17.009277 | 45 |
 | 2026-11-27 00:51:36.666731 | 45 |
@@ -14,11 +15,10 @@
 | 2026-11-22 22:12:21.507855 | 45 |
 | 2026-11-21 21:57:07.795117 | 44 |
 | 2026-11-20 22:51:23.290995 | 44 |
-| 2026-11-19 23:18:56.945855 | 44 |
 
 ### 🍺 Current Beer List
 
-#### 🥫 Bottles & Cans (45)
+#### 🥫 Bottles & Cans (53)
 
 | Name | Style | ABV | Location |
 |------|-------|-----|----------|
@@ -41,14 +41,15 @@
 | Great Lakes Cran Orange Wheat | Wheat Ale | 5.50% | Cleveland, OH |
 | Flying Dog The Truth Citrus Crush | Imperial IPA | 8.70% | Utica, NY |
 | Dogfish Head Tropical Squall | Imperial Golden Ale | 9.00% | Milton, DE |
-| Radeberger Zwickel Bier (16.9oz) | Pilsner | 4.80% | Germany |
-| *... and 25 more* | | | |
+| Key Old Guard | Dunkel | 4.00% | Baltimore, MD |
+| *... and 33 more* | | | |
 
 
 ## 🔄 Recent Changes
 
 | Timestamp | Added | Removed | Total Changes |
 |-----------|-------|---------|---------------|
+| 2026-11-29 22:56:32.069146 | 10 | 2 | 12 |
 | 2026-11-28 22:37:57.787274 | 0 | 0 | 0 |
 | 2026-11-28 00:16:17.009277 | 0 | 0 | 0 |
 | 2026-11-27 00:51:36.666731 | 2 | 2 | 4 |
@@ -58,16 +59,35 @@
 | 2026-11-22 22:12:21.507855 | 4 | 3 | 7 |
 | 2026-11-21 21:57:07.795117 | 3 | 3 | 6 |
 | 2026-11-20 22:51:23.290995 | 0 | 0 | 0 |
-| 2026-11-19 23:18:56.945855 | 3 | 4 | 7 |
 
 ### 🆕 Latest Changes Details
 
-*No changes in the latest update.*
+#### ➕ Added Beers
+
+| Name | Style | ABV | Vessel | Location |
+|------|-------|-----|--------|----------|
+| Brooklyn Black Chocolate Stout | Imperial Stout | 10.00% | Bottle/Can | Brooklyn, NY |
+| Leinenkugel's White Mocha Stout | Stout | 5.60% | Bottle/Can | Golden, CO |
+| Weldwerks Bamm Bamm Rubble Rubble (16oz, $12) | Sour Ale | 5.20% | Bottle/Can | Greely, CO |
+| Samuel Adams Old Fezziwig | Winter Ale | 5.90% | Bottle/Can | Boston, MA |
+| Modelo Espeical | Mexican Cervesa | 4.50% | Bottle/Can | Mexico |
+| Prestige | Lager | 5.00% | Bottle/Can | Holland |
+| New Belgium Honey Orange Tripel | Belgian Tripel | 10.00% | Bottle/Can | Fort Collins, CO |
+| Cigar City Jai Alai White Oak | IPA | 7.50% | Bottle/Can | Tampa, FL |
+| Kronenbourg 1664 | Lager | 5.00% | Bottle/Can | France |
+| Hofbaru Hefe Weizen | Hefeweizen | 5.10% | Bottle/Can | Germany |
+
+#### ➖ Removed Beers
+
+| Name | Style | ABV | Vessel | Location |
+|------|-------|-----|--------|----------|
+| Radeberger Zwickel Bier (16.9oz) | Pilsner | 4.80% | Bottle/Can | Germany |
+| Bitburger Premium Pilsner | Pilsner | 4.80% | Bottle/Can | Germany |
 
 
 ## 📊 Summary
 
-- **Total Snapshots**: 445
-- **Current Beer Count**: 45
-- **Total Change Records**: 444
-- **Data Range**: 2025-09-13 18:31:38.120770 to 2026-11-28 22:37:57.787274
+- **Total Snapshots**: 446
+- **Current Beer Count**: 53
+- **Total Change Records**: 445
+- **Data Range**: 2025-09-13 18:31:38.120770 to 2026-11-29 22:56:32.069146
