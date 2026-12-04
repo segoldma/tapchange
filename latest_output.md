@@ -1,10 +1,11 @@
 # Beer Tracking Report
-*Generated on 2026-12-03 18:32:12*
+*Generated on 2026-12-04 23:35:10*
 
 ## 📸 Beer Snapshots
 
 | Timestamp | Beer Count |
 |-----------|------------|
+| 2026-12-04 23:35:09.944869 | 49 |
 | 2026-12-03 18:32:11.903506 | 51 |
 | 2026-12-02 14:12:29.292379 | 51 |
 | 2026-12-01 07:23:25.374675 | 51 |
@@ -14,11 +15,10 @@
 | 2026-11-27 00:51:36.666731 | 45 |
 | 2026-11-26 00:45:09.290999 | 45 |
 | 2026-11-25 01:11:00.821387 | 45 |
-| 2026-11-24 03:05:06.217490 | 45 |
 
 ### 🍺 Current Beer List
 
-#### 🥫 Bottles & Cans (51)
+#### 🥫 Bottles & Cans (49)
 
 | Name | Style | ABV | Location |
 |------|-------|-----|----------|
@@ -39,16 +39,17 @@
 | Great Lakes Cran Orange Wheat | Wheat Ale | 5.50% | Cleveland, OH |
 | Flying Dog The Truth Citrus Crush | Imperial IPA | 8.70% | Utica, NY |
 | Dogfish Head Tropical Squall | Imperial Golden Ale | 9.00% | Milton, DE |
-| Key Old Guard | Dunkel | 4.00% | Baltimore, MD |
 | Flying Fish Caramel Espresso Porter | Porter | 7.50% | Baltimore, MD |
 | Samuel Smith's Organic Perry | Pear Cider | 5.00% | England |
-| *... and 31 more* | | | |
+| Southern Tier Black Forest Cake | Imperial Stout | 8.60% | Lakewood, NY |
+| *... and 29 more* | | | |
 
 
 ## 🔄 Recent Changes
 
 | Timestamp | Added | Removed | Total Changes |
 |-----------|-------|---------|---------------|
+| 2026-12-04 23:35:09.944869 | 2 | 4 | 6 |
 | 2026-12-03 18:32:11.903506 | 0 | 0 | 0 |
 | 2026-12-02 14:12:29.292379 | 0 | 0 | 0 |
 | 2026-12-01 07:23:25.374675 | 2 | 4 | 6 |
@@ -58,16 +59,29 @@
 | 2026-11-27 00:51:36.666731 | 2 | 2 | 4 |
 | 2026-11-26 00:45:09.290999 | 1 | 1 | 2 |
 | 2026-11-25 01:11:00.821387 | 0 | 0 | 0 |
-| 2026-11-24 03:05:06.217490 | 0 | 0 | 0 |
 
 ### 🆕 Latest Changes Details
 
-*No changes in the latest update.*
+#### ➕ Added Beers
+
+| Name | Style | ABV | Vessel | Location |
+|------|-------|-----|--------|----------|
+| Aslin Volcano Sauce | Sour Ale | 6.00% | Bottle/Can | Alexandria, VA |
+| Aldus Jason Hates It! | IPA | 6.20% | Bottle/Can | Hanover, PA |
+
+#### ➖ Removed Beers
+
+| Name | Style | ABV | Vessel | Location |
+|------|-------|-----|--------|----------|
+| Key Old Guard | Dunkel | 4.00% | Bottle/Can | Baltimore, MD |
+| Prestige | Lager | 5.00% | Bottle/Can | Holland |
+| Great Lakes Christmas Ale | Spiced Ale | 7.50% | Bottle/Can | Cleveland, OH |
+| Guilford Conspiracy | Lager | 4.90% | Bottle/Can | Baltimore, MD |
 
 
 ## 📊 Summary
 
-- **Total Snapshots**: 449
-- **Current Beer Count**: 51
-- **Total Change Records**: 448
-- **Data Range**: 2025-09-13 18:31:38.120770 to 2026-12-03 18:32:11.903506
+- **Total Snapshots**: 450
+- **Current Beer Count**: 49
+- **Total Change Records**: 449
+- **Data Range**: 2025-09-13 18:31:38.120770 to 2026-12-04 23:35:09.944869
