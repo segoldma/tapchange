@@ -1,10 +1,11 @@
 # Beer Tracking Report
-*Generated on 2026-12-15 13:05:01*
+*Generated on 2026-12-16 07:49:11*
 
 ## 📸 Beer Snapshots
 
 | Timestamp | Beer Count |
 |-----------|------------|
+| 2026-12-16 07:49:11.604112 | 49 |
 | 2026-12-15 13:05:01.412937 | 46 |
 | 2026-12-14 06:50:26.929765 | 46 |
 | 2026-12-13 06:39:42.645253 | 46 |
@@ -14,11 +15,10 @@
 | 2026-12-09 02:12:08.595991 | 44 |
 | 2026-12-08 05:29:17.532424 | 44 |
 | 2026-12-06 22:59:29.913007 | 43 |
-| 2026-12-05 22:53:03.965611 | 44 |
 
 ### 🍺 Current Beer List
 
-#### 🥫 Bottles & Cans (46)
+#### 🥫 Bottles & Cans (49)
 
 | Name | Style | ABV | Location |
 |------|-------|-----|----------|
@@ -42,13 +42,14 @@
 | Sly Fox Coastal Odyssey | IPA | 8.70% | Utica, NY |
 | Flying Dog The Truth Juiced Up | IPA | 8.70% | Pottstown, PA |
 | Fort Hope Bravo IPA | IPA | 7.00% | Millersville, MD |
-| *... and 26 more* | | | |
+| *... and 29 more* | | | |
 
 
 ## 🔄 Recent Changes
 
 | Timestamp | Added | Removed | Total Changes |
 |-----------|-------|---------|---------------|
+| 2026-12-16 07:49:11.604112 | 3 | 0 | 3 |
 | 2026-12-15 13:05:01.412937 | 5 | 5 | 10 |
 | 2026-12-14 06:50:26.929765 | 0 | 0 | 0 |
 | 2026-12-13 06:39:42.645253 | 3 | 2 | 5 |
@@ -58,7 +59,6 @@
 | 2026-12-09 02:12:08.595991 | 0 | 0 | 0 |
 | 2026-12-08 05:29:17.532424 | 1 | 0 | 1 |
 | 2026-12-06 22:59:29.913007 | 5 | 6 | 11 |
-| 2026-12-05 22:53:03.965611 | 0 | 5 | 5 |
 
 ### 🆕 Latest Changes Details
 
@@ -66,26 +66,14 @@
 
 | Name | Style | ABV | Vessel | Location |
 |------|-------|-----|--------|----------|
-| Sly Fox Helles Golden Lager | Helles Lager | 4.90% | Bottle/Can | Pottstown, PA |
-| New Belgium Oakspire | Barrel Aged Ale | 9.00% | Bottle/Can | Fort Collins, CO |
-| Dewey Forward Motion | Session IPA | 4.80% | Bottle/Can | Lewes, DE |
-| Silver Branch Gnome for the Holidays | Saison | 7.60% | Bottle/Can | Silver Spring, MD |
-| Manor Hill Westward Wander | IPA | 7.50% | Bottle/Can | Ellicott City, MD |
-
-#### ➖ Removed Beers
-
-| Name | Style | ABV | Vessel | Location |
-|------|-------|-----|--------|----------|
-| New Belgium Honey Orange Tripel | Belgian Tripel | 10.00% | Bottle/Can | Fort Collins, CO |
-| Guilford Conspiracy | Schwarzbier | 4.90% | Bottle/Can | Baltimore, MD |
-| Leinenkugel's White Mocha Stout | Stout | 5.60% | Bottle/Can | Golden, CO |
-| Troegs Mad Elf (2025) | Holiday Ale | 11.00% | Bottle/Can | Hershey, PA |
-| Aldus Haze Field IPA | IPA | 7.00% | Bottle/Can | Hanover, PA |
+| Blossom Cinnamon Espresso Martini ($13) | RTD | 9.00% | Bottle/Can | Washington, DC |
+| Blossom Espresso Martini ($13) | RTD | 9.00% | Bottle/Can | Washington, DC |
+| Blossom Brown Sugar Espresso Martini ($13) | RTD | 8.00% | Bottle/Can | Washington, DC |
 
 
 ## 📊 Summary
 
-- **Total Snapshots**: 460
-- **Current Beer Count**: 46
-- **Total Change Records**: 459
-- **Data Range**: 2025-09-13 18:31:38.120770 to 2026-12-15 13:05:01.412937
+- **Total Snapshots**: 461
+- **Current Beer Count**: 49
+- **Total Change Records**: 460
+- **Data Range**: 2025-09-13 18:31:38.120770 to 2026-12-16 07:49:11.604112
