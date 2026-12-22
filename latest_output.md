@@ -1,10 +1,11 @@
 # Beer Tracking Report
-*Generated on 2026-12-21 23:20:31*
+*Generated on 2026-12-22 21:43:27*
 
 ## 📸 Beer Snapshots
 
 | Timestamp | Beer Count |
 |-----------|------------|
+| 2026-12-22 21:43:27.869525 | 46 |
 | 2026-12-21 23:20:31.789336 | 52 |
 | 2026-12-20 20:21:54.220976 | 52 |
 | 2026-12-19 19:59:18.103488 | 50 |
@@ -14,11 +15,10 @@
 | 2026-12-16 07:49:11.604112 | 49 |
 | 2026-12-15 13:05:01.412937 | 46 |
 | 2026-12-14 06:50:26.929765 | 46 |
-| 2026-12-13 06:39:42.645253 | 46 |
 
 ### 🍺 Current Beer List
 
-#### 🥫 Bottles & Cans (52)
+#### 🥫 Bottles & Cans (46)
 
 | Name | Style | ABV | Location |
 |------|-------|-----|----------|
@@ -42,13 +42,14 @@
 | Sly Fox Coastal Odyssey | IPA | 8.70% | Utica, NY |
 | Flying Dog The Truth Juiced Up | IPA | 8.70% | Pottstown, PA |
 | Fort Hope Bravo IPA | IPA | 7.00% | Millersville, MD |
-| *... and 32 more* | | | |
+| *... and 26 more* | | | |
 
 
 ## 🔄 Recent Changes
 
 | Timestamp | Added | Removed | Total Changes |
 |-----------|-------|---------|---------------|
+| 2026-12-22 21:43:27.869525 | 0 | 6 | 6 |
 | 2026-12-21 23:20:31.789336 | 0 | 0 | 0 |
 | 2026-12-20 20:21:54.220976 | 2 | 0 | 2 |
 | 2026-12-19 19:59:18.103488 | 0 | 0 | 0 |
@@ -58,16 +59,24 @@
 | 2026-12-16 07:49:11.604112 | 3 | 0 | 3 |
 | 2026-12-15 13:05:01.412937 | 5 | 5 | 10 |
 | 2026-12-14 06:50:26.929765 | 0 | 0 | 0 |
-| 2026-12-13 06:39:42.645253 | 3 | 2 | 5 |
 
 ### 🆕 Latest Changes Details
 
-*No changes in the latest update.*
+#### ➖ Removed Beers
+
+| Name | Style | ABV | Vessel | Location |
+|------|-------|-----|--------|----------|
+| New Belgium Oakspire | Barrel Aged Ale | 9.00% | Bottle/Can | Fort Collins, CO |
+| Brooklyn Black Chocolate Stout | Imperial Stout | 10.00% | Bottle/Can | Brooklyn, NY |
+| Fort Hope Alpha Lager | Lager | 5.00% | Bottle/Can | Millersville, MD |
+| Silver Branch Dr. Juicy IPA | IPA | 6.90% | Bottle/Can | Silver Spring, MD |
+| Master Gao Baby Jasmine Tea Lager (11.2oz, $12.50) | Lager | 5.40% | Bottle/Can | China |
+| Fiddlehead Imperial IPA | Imperial IPA | 9.00% | Bottle/Can | Shelburne, VT |
 
 
 ## 📊 Summary
 
-- **Total Snapshots**: 467
-- **Current Beer Count**: 52
-- **Total Change Records**: 466
-- **Data Range**: 2025-09-13 18:31:38.120770 to 2026-12-21 23:20:31.789336
+- **Total Snapshots**: 468
+- **Current Beer Count**: 46
+- **Total Change Records**: 467
+- **Data Range**: 2025-09-13 18:31:38.120770 to 2026-12-22 21:43:27.869525
